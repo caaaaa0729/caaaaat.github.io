@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>网站阅读</title>
+        <style>
+            /* 淡淡背景：白色半透明叠图片 */
+            body {
+                margin: 0;
+                padding: 0;
+                background: linear-gradient(
+                    rgba(255, 255, 255, 0.85), 
+                    rgba(255, 255, 255, 0.85)
+                ), url('caaaaat.jpg');
+                background-size: cover;
+                background-attachment: fixed;
+                background-position: center;
+                font-family: Arial, sans-serif; /* 保持干净 */
+            }
+
+            .box{display:flex;}
+            .left{width:180px;padding:10px;border-right:1px solid #4672d8;}
+            .right{height:90vh;overflow-y:auto;padding:10px;}
+            .back{position:fixed;right:20px;bottom:20px;}
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            <div class="left">
+                <h3>list cat</h3>
+                <p><a href="doc.html#m1">caaaaaat 库存</a></p>
+                <p><a href="doc.html#m2">caaaaaat 员工</a></p>
+                <p><a href="doc.html#m3">caaaaaat 公司帐本</a></p>
+                <p><a href="doc.html#m4">caaaaaat 标准</a></p>
+            </div>
+
+            <!-- 右侧滚动区域开始 -->
+            <div class="right">
+                <div id="m1">
+                    <h3>硬盘配置清单</h3>
+                    <p>选择查看</p>
+                    <p style="padding-left: 12pt;"><a href="#m1_cpu">cpu库存</a></p>
+                    <p style="padding-left: 12pt;"><a href="#m1_motherboard">主板库存</a></p>
+                    <p style="padding-left: 12pt;"><a href="#m1_ram">内存库存</a></p>
+                    <p style="padding-left: 12pt;"><a href="#m1_gpu">显卡库存</a></p>
+                    <p style="padding-left: 12pt;"><a href="#m1_HDD">硬盘库存</a></p>
+                    <p style="padding-left: 12pt;"><a href="#m1_eng">电源库存</a></p>
+
+                    <div id="m1_cpu">
+                        <h3>cpu库存详情</h3>
+                        <h4>酷睿</h4>
+                        <p>i5 4590</p>
+                        <p>i3 560</p>
+                        <p>i5 4570</p>
+                        <p>i5 6700k</p>
+                        <p>i7 4790k</p>
+
+                        <p>         </p>
+                        <h4>奔腾,赛扬</h4>
+                        <p>g1820</p>
+                        <p>         </p>
+                        <h4>xeon</h4>
+                        <p>e5 2630 v3</p>
+                        <p>e3 1220 v5</p>
+                        <p>xeon 4114</p>
+                    </div>
+
+                    <div id="m1_motherboard">
+                        <h3>主板库存详情</h3>
+                        <h4>H系列主板</h4>
+                        <p>h81m-K</p>
+                        <p>       </p>
+                        <h4>B系列</h4>
+                        <p>b85 * 1</p>
+                        <p>       </p>
+                        <h4>z系列</h4>
+                        <p>z97 msi</p>
+                        <h4>x99/x79系列</h4>
+                        <p>暂无</p>
+                    </div>
+
+                    <div id="m1_ram">
+                        <h3>内存详情</h3>
+                        <h4>ddr3</h4>
+                        <p>d3 1333 4g *1</p>
+                        <p>d3 1666 8g *1</p>
+                        <p>d2 4g*1        </p>
+                        <p>d4 8g*2  laptop</p>
+                    </div>
+                    <div id="m1_gpu">
+                        <h3>显卡详情</h3>
+                        <p>wx4100 4g</p>
+                        <p>       </p>
+                    </div>
+
+                    <div id="m1_HDD">
+                        <h3>硬盘</h3>
+                        <p>金士顿240 A * 1</p>
+                        <p>intel 545s 256g</p>
+                        <p>昂达 m2 256g</p>
+                    </div>
+                    <div id="m1_eng">
+                        <h3>电源库存详情</h3>
+                        <p>450W * 1</p>
+                    </div>
+                </div>
+
+                <div id="m2">
+                    <h3>员工列表</h3>
+                    <p>caaaaaat qwq 只有一人:</p>
+                </div>
+
+                <div id="m3">
+                    <h3>公司帐本</h3>
+                    <h4>2026 年 6 月</h4>
+                    <p>25000元</p>
+                    <p>        </p>
+                </div>
+
+                <div id="m4">
+                    <h3>公司经营理念</h3>
+                    <p>在给用户提供电脑服务是一定要把利润控制在百分之七一下 让用户用最少的钱换取最大的服务,性能<br>-----ACC caaaaaat公司董事长小caaaaat仓鼠</p>
+                </div>
+            </div>
+            <!-- 右侧滚动区域结束 -->
+        </div>
+
+        <div class="back"><a href="list.html">返回</a></div>
+    </body>
+</html>
